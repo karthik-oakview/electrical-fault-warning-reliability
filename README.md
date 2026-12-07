@@ -14,6 +14,8 @@ This study evaluates these challenges across four public electrical datasets and
 
 Paper Title: Reliability-Aware Machine Learning for Early Electrical Fault Warning Under Cross-Condition Distribution Shifts
 
+Primary Author: Karthik Arumugam
+
 Authors: Karthik Arumugam and Rinkal Jain
 
 Status: Presented at the conference; awaiting publication.
